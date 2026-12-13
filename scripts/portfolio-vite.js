@@ -91,6 +91,22 @@ export function portfolioPlugin() {
     transformIndexHtml(html, context) {
       return context.path === '/index.html' || context.path === '/' ? siteMetadata(config, html) : html
     },
+    generateBundle() {
+      const vendorDirectory = join(dirname(require.resolve('decap-cms/package.json')), 'dist')
+      for (const filename of readdirSync(vendorDirectory)) {
+        if (!/(?:^|\.)decap-cms\.js$|\.wasm$|^cms\.css$/.test(filename)) continue
+        this.emitFile({
+          type: 'asset',
+          fileName: 'admin/vendor/' + filename,
+          source: readFileSync(join(vendorDirectory, filename)),
+        })
+      }
+      this.emitFile({
+        type: 'asset',
+        fileName: 'admin/vendor/validation.js',
+        source: readFileSync(new URL('../src/data/validation.js', import.meta.url)),
+      })
+    },
     configureServer(server) {
       const vendorDirectory = dirname(require.resolve('decap-cms/package.json'))
       const sessions = new Set()

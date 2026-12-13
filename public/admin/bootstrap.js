@@ -1,6 +1,7 @@
 const { document, location, fetch, localStorage } = globalThis
 const root = document.documentElement
 const mode = root.dataset.localCms
+const production = !mode && location.origin === 'https://nirwan-personal-digital-cv.vercel.app'
 const status = document.getElementById('editor-status')
 const message = document.getElementById('editor-message')
 const form = document.getElementById('editor-pin-form')
@@ -15,7 +16,9 @@ const translations = {
     title: 'Portfolio editor',
     locked: 'Enter the PIN to open the local editor.',
     loading: 'Opening the local editor…',
-    pending: 'Production editor access is pending configuration.',
+    productionLoading: 'Opening the portfolio editor…',
+    productionError: 'The portfolio editor could not load. Reload the page to try again.',
+    pending: 'Production editing is available on the portfolio site.',
     label: 'Development PIN',
     unlock: 'Unlock editor',
     lock: 'Lock editor',
@@ -29,7 +32,9 @@ const translations = {
     title: 'Editor konten portofolio',
     locked: 'Masukkan PIN untuk membuka editor lokal.',
     loading: 'Membuka editor lokal…',
-    pending: 'Akses editor produksi menunggu konfigurasi.',
+    productionLoading: 'Membuka editor portofolio…',
+    productionError: 'Editor portofolio tidak dapat dimuat. Muat ulang halaman untuk mencoba lagi.',
+    pending: 'Editor produksi tersedia di situs portofolio.',
     label: 'PIN pengembangan',
     unlock: 'Buka editor',
     lock: 'Kunci editor',
@@ -42,7 +47,7 @@ const translations = {
 }
 
 let language = 'en'
-let messageKey = { locked: 'locked', unlocked: 'loading' }[mode] ?? 'pending'
+let messageKey = { locked: 'locked', unlocked: 'loading' }[mode] ?? (production ? 'productionLoading' : 'pending')
 let feedbackKey = ''
 try {
   if (localStorage.getItem('portfolio-language') === 'id') language = 'id'
@@ -77,7 +82,7 @@ function showProxyMessage() {
   render()
 }
 
-async function startEditor() {
+async function startLocalEditor() {
   const probe = await fetch('/admin/local-api/api/v1', {
     method: 'POST',
     headers: { 'Content-Type': 'application/json' },
@@ -88,7 +93,15 @@ async function startEditor() {
     showProxyMessage()
     return
   }
+  await startEditor({
+    config: {
+      backend: { name: 'git-gateway' },
+      local_backend: { url: location.origin + '/admin/local-api/api/v1' },
+    },
+  }, '/src/data/validation.js')
+}
 
+async function startEditor(options, validationUrl) {
   // Decap's standalone bundle includes its own editor runtime.
   globalThis.CMS_MANUAL_INIT = true
   const script = document.createElement('script')
@@ -98,7 +111,7 @@ async function startEditor() {
     script.onerror = reject
     document.head.append(script)
   })
-  const validation = await import('/src/data/validation.js')
+  const validation = await import(validationUrl)
   const cms = globalThis.CMS
   cms.registerEventListener({
     name: 'preSave',
@@ -132,12 +145,7 @@ async function startEditor() {
     },
   })
   status.hidden = true
-  cms.init({
-    config: {
-      backend: { name: 'git-gateway' },
-      local_backend: { url: location.origin + '/admin/local-api/api/v1' },
-    },
-  })
+  cms.init(options)
 }
 
 render()
@@ -176,5 +184,11 @@ if (mode === 'locked') {
   globalThis.addEventListener('pageshow', event => {
     if (event.persisted) location.reload()
   })
-  startEditor().catch(showProxyMessage)
+  startLocalEditor().catch(showProxyMessage)
+} else if (production) {
+  startEditor({}, '/admin/vendor/validation.js').catch(() => {
+    messageKey = 'productionError'
+    status.hidden = false
+    render()
+  })
 }

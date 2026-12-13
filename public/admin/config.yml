@@ -1,4 +1,7 @@
-# The local bootstrap supplies its proxy backend. Configure the approved backend separately before production.
+backend:
+  name: turbo-github
+  turbo_site_id: 08ea61ee-d1ee-413a-bae7-384abfd5c767
+  branch: main
 media_folder: public/uploads
 public_folder: /uploads
 publish_mode: simple
