@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="robots" content="noindex, nofollow">
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+    <link rel="cms-config-url" type="text/yaml" href="/admin/config.yml">
+    <title>Portfolio editor</title>
+    <style>
+      :root {
+        --admin-bg: #0b1120;
+        --admin-surface: #151e2e;
+        --admin-text: #f1f5f9;
+        --admin-muted: #a5b3c8;
+        --admin-border: #294355;
+        --admin-action: #2dd9f3;
+        --admin-on-action: #032135;
+        --admin-error: #ff8b86;
+      }
+      :root[data-theme="light"] {
+        --admin-bg: #f2f6f8;
+        --admin-surface: #fff;
+        --admin-text: #0f172a;
+        --admin-muted: #475569;
+        --admin-border: #bccadd;
+        --admin-action: #08667c;
+        --admin-on-action: #fff;
+        --admin-error: #a52f35;
+      }
+      body { margin: 0; }
+      body:has(#editor-status:not([hidden])) {
+        display: grid;
+        min-height: 100dvh;
+        place-items: center;
+        background: var(--admin-bg);
+      }
+      #editor-status {
+        box-sizing: border-box;
+        width: min(25rem, calc(100% - 2rem));
+        margin: 1rem 0;
+        padding: clamp(1rem, 5vw, 2rem);
+        border: 1px solid var(--admin-border);
+        border-radius: 12px;
+        background: var(--admin-surface);
+        color: var(--admin-text);
+        font: 1rem/1.6 system-ui, sans-serif;
+      }
+      #editor-status h1 { margin: 0; font-size: 1.45rem; line-height: 1.25; }
+      #editor-message { color: var(--admin-muted); }
+      #editor-status header, #editor-status footer { display: flex; gap: 1rem; align-items: center; justify-content: space-between; }
+      #editor-status button, #editor-status input, #editor-lock {
+        box-sizing: border-box;
+        min-height: 44px;
+        border: 1px solid var(--admin-border);
+        border-radius: 8px;
+        padding: .5rem .75rem;
+        background: var(--admin-bg);
+        color: var(--admin-text);
+        font: inherit;
+      }
+      #editor-status button, #editor-lock { cursor: pointer; }
+      #editor-status input { display: block; width: 100%; margin: .25rem 0 .75rem; }
+      #editor-status :focus-visible, #editor-lock:focus-visible {
+        outline: 2px solid var(--admin-action);
+        outline-offset: 3px;
+      }
+      #editor-status button[type="submit"] {
+        width: 100%;
+        border-color: transparent;
+        background: var(--admin-action);
+        color: var(--admin-on-action);
+        font-weight: 600;
+      }
+      #editor-feedback { color: var(--admin-error); }
+      #editor-feedback:empty { margin: 0; }
+      #editor-status footer { margin-top: 1rem; }
+      #editor-back { color: var(--admin-action); }
+      #editor-lock {
+        position: fixed;
+        right: 1rem;
+        bottom: 1rem;
+        z-index: 10;
+        font: 600 .875rem/1.25 system-ui, sans-serif;
+      }
+    </style>
+  </head>
+  <body>
+    <main id="editor-status">
+      <header>
+        <h1 id="editor-title">Portfolio editor</h1>
+        <button id="editor-language" type="button" hidden>ID</button>
+      </header>
+      <p id="editor-message">Production editor access is pending configuration.</p>
+      <form id="editor-pin-form" hidden>
+        <label for="editor-pin">Development PIN</label>
+        <input id="editor-pin" type="password" inputmode="numeric" autocomplete="off" maxlength="5" required aria-describedby="editor-feedback">
+        <button id="editor-unlock" type="submit">Unlock editor</button>
+      </form>
+      <p id="editor-feedback" role="alert"></p>
+      <footer><a id="editor-back" href="/">Back to portfolio</a></footer>
+    </main>
+    <button id="editor-lock" type="button" hidden>Lock editor</button>
+    <script type="module" src="/admin/bootstrap.js"></script>
+  </body>
+</html>

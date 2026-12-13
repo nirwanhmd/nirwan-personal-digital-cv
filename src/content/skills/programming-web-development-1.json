@@ -1,0 +1,12 @@
+{
+  "name": "Programming & Web Development",
+  "category": "Hard Skills",
+  "description": "C/C++, basic Python programming, foundational web development, React, and AI-assisted software development.",
+  "order": 6,
+  "visible": true,
+  "indonesian": {
+    "name": "Pemrograman & Pengembangan Web",
+    "description": "C/C++, dasar-dasar pemrograman Python, dasar-dasar pengembangan web, React, dan pengembangan perangkat lunak berbantuan AI.",
+    "category": "Keahlian Teknis"
+  }
+}

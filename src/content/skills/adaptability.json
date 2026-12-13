@@ -1,0 +1,12 @@
+{
+  "name": "Adaptability",
+  "category": "Soft Skills",
+  "description": "Adapting to new technologies, environments, and challenges.",
+  "order": 4,
+  "visible": true,
+  "indonesian": {
+    "name": "Kemampuan Beradaptasi",
+    "description": "Beradaptasi dengan teknologi, lingkungan, dan tantangan baru.",
+    "category": "Keahlian Nonteknis"
+  }
+}

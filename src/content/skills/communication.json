@@ -1,0 +1,12 @@
+{
+  "name": "Communication",
+  "category": "Soft Skills",
+  "description": "Communicating ideas and technical information clearly and effectively.",
+  "order": 3,
+  "visible": true,
+  "indonesian": {
+    "name": "Komunikasi",
+    "description": "Menyampaikan ide dan informasi teknis dengan jelas dan efektif.",
+    "category": "Keahlian Nonteknis"
+  }
+}

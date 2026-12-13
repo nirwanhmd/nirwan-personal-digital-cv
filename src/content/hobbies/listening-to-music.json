@@ -1,0 +1,16 @@
+{
+  "name": "Listening to Music",
+  "summary": "Finding inspiration, relaxation, and focus through music.",
+  "description": "Music is an essential part of my daily life. I enjoy listening to music to relax, recharge, improve my focus, and accompany me throughout different activities.",
+  "category": "Entertainment",
+  "cover": "/uploads/jvh.png",
+  "iconKey": "music",
+  "order": 4,
+  "visible": true,
+  "indonesian": {
+    "name": "Mendengarkan Musik",
+    "summary": "Menemukan inspirasi, ketenangan, dan fokus melalui musik.",
+    "description": "Musik adalah bagian penting dari keseharian saya. Saya senang mendengarkan musik untuk bersantai, memulihkan energi, meningkatkan fokus, dan menemani berbagai aktivitas saya.",
+    "category": "Hiburan"
+  }
+}

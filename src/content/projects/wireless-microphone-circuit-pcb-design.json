@@ -1,0 +1,28 @@
+{
+  "title": "Wireless Microphone Circuit & PCB Design",
+  "summary": "A wireless microphone circuit design project using KiCad, focusing on electronic schematic design, component arrangement, and printed circuit board (PCB) layout development.",
+  "description": "This project focuses on the design of a wireless microphone circuit using KiCad, an electronic design automation (EDA) software for schematic capture and printed circuit board development.\n\nThe design process involves representing electronic component connections through a circuit schematic and developing a PCB layout by arranging component footprints and routing electrical connections.\n\nThis project demonstrates the practical application of electronic circuit design, PCB layout development, and the use of engineering design software for wireless audio applications.",
+  "background": "Wireless microphones enable audio transmission without a direct wired connection. This project explores the electronic circuit and PCB design process for wireless microphone applications using digital engineering design tools.",
+  "categories": [
+    "\tElectronics & Hardware Development"
+  ],
+  "stack": [],
+  "cover": "/uploads/whatsapp-image-2026-12-13-at-15.57.58.jpeg",
+  "gallery": [
+    {
+      "image": "/uploads/whatsapp-image-2026-12-13-at-15.59.01.jpeg",
+      "alt": "Dokumentasi"
+    }
+  ],
+  "status": "Academic Project",
+  "documentationUrl": "https://youtu.be/ueR486WQfd4?si=gFqe5CZ9-nayjPpb",
+  "featured": false,
+  "order": 1000,
+  "visible": true,
+  "indonesian": {
+    "title": "Perancangan Rangkaian dan PCB Mikrofon Nirkabel",
+    "summary": "Proyek perancangan rangkaian mikrofon nirkabel menggunakan KiCad yang berfokus pada pembuatan skematik elektronika, penataan komponen, dan perancangan tata letak printed circuit board (PCB).",
+    "description": "Proyek ini berfokus pada perancangan rangkaian mikrofon nirkabel menggunakan KiCad, perangkat lunak electronic design automation (EDA) untuk pembuatan skematik dan perancangan printed circuit board (PCB).\n\nProses perancangan meliputi penggambaran hubungan antar komponen elektronika melalui skematik rangkaian serta pengembangan tata letak PCB melalui penempatan footprint komponen dan pembuatan jalur koneksi listrik.\n\nProyek ini menunjukkan penerapan praktis perancangan rangkaian elektronika, pengembangan tata letak PCB, serta penggunaan perangkat lunak desain teknik untuk aplikasi audio nirkabel.",
+    "background": "Mikrofon nirkabel memungkinkan transmisi audio tanpa menggunakan koneksi kabel secara langsung. Proyek ini mempelajari proses perancangan rangkaian elektronika dan PCB untuk aplikasi mikrofon nirkabel menggunakan perangkat lunak desain teknik."
+  }
+}

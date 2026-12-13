@@ -1,0 +1,37 @@
+{
+  "title": "Wajan Bolic Antenna Design, Simulation & Implementation",
+  "summary": "A directional antenna project involving Wajan Bolic antenna design, electromagnetic simulation using CST Studio Suite, physical prototype development, and field testing for wireless communication applications.",
+  "description": "This project focuses on the design, simulation, and implementation of a Wajan Bolic antenna as a low-cost directional antenna for wireless communication applications.\n\nThe design process begins with three-dimensional antenna modeling and electromagnetic simulation using CST Studio Suite to study antenna characteristics and performance. The antenna prototype is then constructed using a metallic cooking pan as a reflector, a PVC pipe, and supporting components.\n\nField testing is conducted to observe wireless signal reception and evaluate the practical operation of the antenna. This project demonstrates the application of antenna theory, electromagnetic simulation, RF engineering, hardware prototyping, and wireless communication principles.",
+  "background": "Wireless communication performance is influenced by antenna characteristics, signal propagation, and environmental conditions. The Wajan Bolic antenna offers an affordable approach to directional signal reception by utilizing readily available materials as an antenna reflector structure.",
+  "contribution": "Contributed to antenna design, 3D modeling and electromagnetic simulation using CST Studio Suite, component preparation, prototype assembly, antenna positioning, and wireless signal reception testing.",
+  "categories": [
+    "Telecommunication & Wireless Communication"
+  ],
+  "cover": "/uploads/whatsapp-image-2026-12-13-at-16.11.25.jpeg",
+  "gallery": [
+    {
+      "image": "/uploads/whatsapp-image-2026-12-13-at-16.11.25.jpeg",
+      "alt": "Dokumentasi"
+    },
+    {
+      "image": "/uploads/whatsapp-image-2026-12-13-at-16.10.11.jpeg",
+      "alt": "Dokumentasi"
+    },
+    {
+      "image": "/uploads/whatsapp-image-2026-12-13-at-16.08.31.jpeg",
+      "alt": "Dokumentasi"
+    }
+  ],
+  "status": "Academic Project",
+  "documentationUrl": "https://drive.google.com/file/d/17DE-eFcj3H4XvlsTByiYg0i5RxDrHhBo/view?usp=drivesdk",
+  "featured": false,
+  "order": 4,
+  "visible": true,
+  "indonesian": {
+    "title": "Perancangan, Simulasi, dan Implementasi Antena Wajan Bolic",
+    "summary": "Proyek antena terarah yang meliputi perancangan antena Wajan Bolic, simulasi elektromagnetik menggunakan CST Studio Suite, pembuatan prototipe fisik, serta pengujian lapangan untuk aplikasi komunikasi nirkabel.",
+    "description": "Proyek ini berfokus pada perancangan, simulasi, dan implementasi antena Wajan Bolic sebagai antena terarah berbiaya rendah untuk aplikasi komunikasi nirkabel.\n\nProses perancangan diawali dengan pemodelan antena tiga dimensi dan simulasi elektromagnetik menggunakan CST Studio Suite untuk mempelajari karakteristik dan kinerja antena. Selanjutnya, prototipe antena dibuat menggunakan wajan logam sebagai reflektor, pipa PVC, serta komponen pendukung lainnya.\n\nPengujian lapangan dilakukan untuk mengamati penerimaan sinyal nirkabel dan mengevaluasi cara kerja antena secara langsung. Proyek ini menunjukkan penerapan teori antena, simulasi elektromagnetik, teknik frekuensi radio, pembuatan prototipe perangkat keras, dan prinsip komunikasi nirkabel.",
+    "contribution": "Berkontribusi dalam perancangan antena, pemodelan tiga dimensi dan simulasi elektromagnetik menggunakan CST Studio Suite, persiapan komponen, perakitan prototipe, pengarahan antena, serta pengujian penerimaan sinyal nirkabel.",
+    "background": "Kinerja komunikasi nirkabel dipengaruhi oleh karakteristik antena, propagasi sinyal, dan kondisi lingkungan. Antena Wajan Bolic menawarkan pendekatan ekonomis untuk penerimaan sinyal terarah dengan memanfaatkan material yang mudah diperoleh sebagai struktur reflektor antena."
+  }
+}

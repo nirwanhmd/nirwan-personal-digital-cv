@@ -1,0 +1,12 @@
+{
+  "name": "Telecommunication & Cellular Networks",
+  "category": "Hard Skills",
+  "description": "Cellular network planning, drive testing, radio signal analysis, coverage optimization, TEMS Investigation, and Atoll.",
+  "order": 1,
+  "visible": true,
+  "indonesian": {
+    "name": "Telekomunikasi & Jaringan Seluler",
+    "description": "Perencanaan jaringan seluler, drive test, analisis sinyal radio, optimasi cakupan, TEMS Investigation, dan Atoll.",
+    "category": "Keahlian Teknis"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "title": "Water Level Indicator System",
+  "summary": "An analog electronic system designed to detect and indicate different water levels using transistor-based switching circuits, multi-level LED indicators, and an audible alert.",
+  "description": "Developed as part of the Telecommunication Electronics course, this project focuses on designing and implementing a water level indicator using fundamental analog electronic components.\n\nThe system utilizes conductive sensing electrodes positioned at different heights to detect changes in water levels. As the water reaches each sensing point, a transistor-based switching circuit activates the corresponding LED indicator, providing a visual representation of the water level. The system is also equipped with a buzzer for audible notification.\n\nThis project demonstrates the practical application of transistor switching, electronic circuit design, sensor integration, hardware assembly, and functional testing without relying on a microcontroller.",
+  "background": "Monitoring water levels is useful for various applications, including water tanks and reservoirs. This project explores a simple and low-cost approach to water level indication using fundamental analog electronic circuits.",
+  "categories": [
+    "Electronics & Hardware Development"
+  ],
+  "cover": "/uploads/whatsapp-image-2026-12-13-at-15.49.15.jpeg",
+  "gallery": [
+    {
+      "image": "/uploads/whatsapp-image-2026-12-13-at-15.41.28.jpeg",
+      "alt": "Gambar Water Level Indicator System"
+    }
+  ],
+  "status": "Academic Project",
+  "documentationUrl": "https://youtu.be/Akhr9W0X-5E?si=TMPTUzLyQlAZayAq",
+  "featured": false,
+  "order": 1000,
+  "visible": true,
+  "indonesian": {
+    "title": "Sistem Indikator Ketinggian Air",
+    "categories": [],
+    "summary": "Sistem elektronika analog yang dirancang untuk mendeteksi dan menampilkan berbagai tingkat ketinggian air menggunakan rangkaian pensaklaran transistor, indikator LED bertingkat, dan peringatan suara.",
+    "description": "Proyek ini dikembangkan untuk memenuhi tugas mata kuliah Elektronika Telekomunikasi dengan berfokus pada perancangan dan implementasi alat indikator ketinggian air menggunakan komponen dasar elektronika analog.\n\nSistem menggunakan elektroda konduktif yang ditempatkan pada beberapa ketinggian untuk mendeteksi perubahan level air. Ketika air mencapai titik pendeteksian tertentu, rangkaian pensaklaran transistor mengaktifkan indikator LED yang sesuai sehingga ketinggian air dapat diketahui secara visual. Sistem juga dilengkapi dengan buzzer sebagai indikator suara.\n\nProyek ini menunjukkan penerapan praktis pensaklaran transistor, perancangan rangkaian elektronika, integrasi sensor, perakitan perangkat keras, dan pengujian fungsional tanpa menggunakan mikrokontroler.",
+    "background": "Pemantauan ketinggian air bermanfaat dalam berbagai penerapan, termasuk tangki dan tempat penampungan air. Proyek ini mengembangkan pendekatan sederhana dan ekonomis untuk menampilkan ketinggian air menggunakan rangkaian dasar elektronika analog."
+  }
+}

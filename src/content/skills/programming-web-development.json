@@ -1,0 +1,12 @@
+{
+  "name": "Engineering & Development Tools",
+  "category": "Hard Skills",
+  "description": "Visual Studio Code, Arduino IDE, EasyEDA, Proteus, Tinkercad, and basic Linux operations.",
+  "order": 8,
+  "visible": true,
+  "indonesian": {
+    "name": "Perangkat Teknik & Pengembangan",
+    "description": "Visual Studio Code, Arduino IDE, EasyEDA, Proteus, Tinkercad, dan pengoperasian dasar Linux.",
+    "category": "Keahlian Teknis"
+  }
+}

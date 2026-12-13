@@ -1,0 +1,12 @@
+{
+  "name": "Electronics & Hardware Development",
+  "category": "Hard Skills",
+  "description": "Electronic circuit design, wiring, soldering, prototyping, device assembly, functional testing, and hardware troubleshooting.",
+  "order": 4,
+  "visible": true,
+  "indonesian": {
+    "name": "Elektronika & Pengembangan Perangkat Keras",
+    "description": "Perancangan rangkaian elektronika, pengawatan, penyolderan, pembuatan prototipe, perakitan perangkat, pengujian fungsional, dan pemecahan masalah perangkat keras.",
+    "category": "Keahlian Teknis"
+  }
+}

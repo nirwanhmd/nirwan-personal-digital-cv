@@ -1,0 +1,17 @@
+{
+  "name": "Nature Exploration",
+  "summary": "Discovering new places and appreciating the beauty of the outdoors.",
+  "description": "I enjoy exploring nature, discovering new places, and experiencing the beauty of the outdoors. Spending time in natural surroundings allows me to recharge, gain fresh perspectives, and appreciate life beyond technology.",
+  "category": "Outdoor & Adventure",
+  "cover": "/uploads/hgcg.png",
+  "gallery": [],
+  "iconKey": "travel",
+  "order": 2,
+  "visible": true,
+  "indonesian": {
+    "name": "Menjelajahi Alam",
+    "summary": "Menemukan tempat baru dan menikmati keindahan alam terbuka.",
+    "description": "Saya senang menjelajahi alam, menemukan tempat baru, dan menikmati keindahan alam terbuka. Menghabiskan waktu di tengah alam membantu saya memulihkan energi, memperoleh sudut pandang baru, dan menghargai kehidupan di luar teknologi.",
+    "category": "Alam Terbuka & Petualangan"
+  }
+}

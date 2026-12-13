@@ -1,0 +1,14 @@
+{
+  "title": "Linux Unhatched",
+  "issuer": "Cisco Networking Academy",
+  "issueDate": "2024",
+  "image": "/uploads/linux-unchanted.png",
+  "category": "Operating Systems",
+  "description": "Completed introductory Linux coursework covering operating system fundamentals, command-line operations, file and directory management, and basic file permissions.",
+  "order": 4,
+  "visible": true,
+  "indonesian": {
+    "category": "Sistem Operasi",
+    "description": "Menyelesaikan pembelajaran pengantar Linux yang mencakup dasar-dasar sistem operasi, penggunaan baris perintah, pengelolaan berkas dan direktori, serta izin akses berkas dasar."
+  }
+}

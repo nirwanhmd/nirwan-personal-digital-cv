@@ -1,0 +1,51 @@
+{
+  "title": "IoT-Based Smart Irrigation & Soil Monitoring System",
+  "summary": "An IoT-based smart irrigation system integrating real-time soil and environmental monitoring, automated irrigation scheduling, moisture-based pump control, and a web-based dashboard for remote monitoring and control.",
+  "description": "This project focuses on developing an Internet of Things (IoT) based smart irrigation system to support agricultural monitoring and improve irrigation management through soil and environmental data.\n\nThe system utilizes an ESP32-S3 microcontroller integrated with NPK 8-in-1 sensors, capacitive soil moisture sensors, and an SHT30 sensor to monitor soil nutrients, moisture, temperature, pH, electrical conductivity, salinity, and ambient environmental conditions.\n\nSensor data is transmitted through Wi-Fi using an HTTPS REST API and stored in a database for real-time monitoring and historical data analysis. A web-based dashboard provides operational status information, sensor visualization, historical data logs, date filtering, and CSV data export.\n\nThe irrigation control system supports independent pump control across three agricultural plots through scheduled irrigation, soil moisture thresholds, and manual control. Moisture-based automation operates within configured irrigation schedules to support more controlled water usage.\n\nThis project demonstrates the integration of embedded systems, sensor technologies, IoT communication, electrical control systems, database management, and web development into an integrated smart agriculture solution.",
+  "background": "Conventional irrigation practices often rely on manual observations and fixed watering routines without considering actual soil conditions. This project applies IoT technology to provide soil and environmental monitoring, remote irrigation control, and data-driven automation to support more efficient agricultural water management.",
+  "objectives": [
+    "English\tBahasa Indonesia Develop an integrated IoT-based irrigation system.",
+    "Monitor soil and environmental parameters remotely.",
+    "Automate irrigation based on schedules and soil moisture conditions.",
+    "Support independent irrigation control across multiple plots.",
+    "Support efficient water usage through data-driven irrigation management."
+  ],
+  "contribution": "Contributed to system architecture design, ESP32-S3 programming, sensor integration, electronic circuit development, irrigation control logic, IoT data communication, database integration, web dashboard development, and system functional testing.",
+  "categories": [
+    "IoT & Embedded Systems"
+  ],
+  "cover": "/uploads/whatsapp-image-2026-12-13-at-17.06.22.jpeg",
+  "gallery": [
+    {
+      "image": "/uploads/whatsapp-image-2026-12-13-at-17.06.11.jpeg",
+      "alt": "Dokumentasi"
+    },
+    {
+      "image": "/uploads/whatsapp-image-2026-12-13-at-17.06.22-1-.jpeg",
+      "alt": "Dokumentasi"
+    },
+    {
+      "image": "/uploads/whatsapp-image-2026-12-13-at-17.06.24-1-.jpeg",
+      "alt": "Dokumentasi"
+    }
+  ],
+  "status": "Internship Project",
+  "featured": true,
+  "order": 2,
+  "visible": true,
+  "indonesian": {
+    "title": "Sistem Irigasi Pintar dan Monitoring Kondisi Tanah Berbasis IoT",
+    "summary": "Sistem irigasi pintar berbasis IoT yang mengintegrasikan pemantauan kondisi tanah dan lingkungan secara real-time, penjadwalan irigasi otomatis, pengendalian pompa berdasarkan kelembapan tanah, serta dashboard berbasis web untuk pemantauan dan pengendalian jarak jauh.",
+    "description": "Proyek ini berfokus pada pengembangan sistem irigasi pintar berbasis Internet of Things (IoT) untuk mendukung pemantauan pertanian dan meningkatkan pengelolaan irigasi berdasarkan data kondisi tanah dan lingkungan.\n\nSistem menggunakan mikrokontroler ESP32-S3 yang terintegrasi dengan sensor NPK 8-in-1, capacitive soil moisture, dan SHT30 untuk memantau kandungan unsur hara tanah, kelembapan, suhu, pH, konduktivitas listrik, salinitas, serta kondisi lingkungan sekitar.\n\nData sensor dikirimkan melalui koneksi Wi-Fi menggunakan HTTPS REST API dan disimpan dalam basis data untuk mendukung pemantauan secara real-time dan analisis data historis. Dashboard berbasis web menyediakan informasi status operasional, visualisasi data sensor, riwayat data, penyaringan berdasarkan tanggal, serta ekspor data dalam format CSV.\n\nSistem pengendalian irigasi mendukung pengoperasian pompa secara independen pada tiga petak lahan melalui penjadwalan irigasi, pengaturan ambang batas kelembapan tanah, dan pengendalian manual. Otomatisasi berdasarkan kelembapan tanah bekerja dalam rentang jadwal irigasi yang telah ditentukan untuk mendukung penggunaan air yang lebih terkendali.\n\nProyek ini menunjukkan integrasi sistem tertanam, teknologi sensor, komunikasi IoT, sistem kendali kelistrikan, pengelolaan basis data, serta pengembangan web dalam sebuah solusi pertanian pintar yang terintegrasi.",
+    "background": "Metode irigasi konvensional sering mengandalkan pengamatan manual dan rutinitas penyiraman tanpa mempertimbangkan kondisi aktual tanah. Proyek ini menerapkan teknologi IoT untuk menyediakan pemantauan kondisi tanah dan lingkungan, pengendalian irigasi jarak jauh, serta otomatisasi berbasis data guna mendukung pengelolaan air pertanian yang lebih efisien.",
+    "objectives": [
+      "Mengembangkan sistem irigasi berbasis IoT yang terintegrasi.",
+      "Memantau parameter tanah dan lingkungan dari jarak jauh.",
+      "Mengotomatiskan irigasi berdasarkan jadwal dan kondisi kelembapan tanah.",
+      "Mendukung pengendalian irigasi secara independen pada beberapa petak lahan.",
+      "Mendukung efisiensi penggunaan air melalui pengelolaan irigasi berbasis data."
+    ],
+    "categories": [],
+    "contribution": "Berkontribusi dalam perancangan arsitektur sistem, pemrograman ESP32-S3, integrasi sensor, pengembangan rangkaian elektronika, perancangan logika pengendalian irigasi, komunikasi data IoT, integrasi basis data, pengembangan dashboard berbasis web, serta pengujian fungsional sistem."
+  }
+}

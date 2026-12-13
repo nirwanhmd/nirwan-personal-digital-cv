@@ -1,0 +1,22 @@
+# Dependencies and local build output
+node_modules/
+dist/
+dist-ssr/
+*.local
+*.log
+
+# Private sources and credentials
+.env*
+CONTENT_DATA.md
+private/
+*.pem
+*.key
+*.pfx
+*.p12
+
+# Deployment and local test artifacts
+.vercel/
+coverage/
+playwright-report/
+playwright/.cache/
+test-results/

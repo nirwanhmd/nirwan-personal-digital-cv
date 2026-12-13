@@ -1,0 +1,12 @@
+{
+  "name": "IoT & Embedded Systems",
+  "category": "Hard Skills",
+  "description": "ESP32, Arduino, sensor and actuator integration, embedded systems, hardware-software integration, and IoT-based system development.",
+  "order": 3,
+  "visible": true,
+  "indonesian": {
+    "name": "IoT & Sistem Tertanam",
+    "description": "ESP32, Arduino, integrasi sensor dan aktuator, sistem tertanam, integrasi perangkat keras dan perangkat lunak, serta pengembangan sistem berbasis IoT.",
+    "category": "Keahlian Teknis"
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "title": "AI-Based Automatic Waste Sorting System",
+  "summary": "An AI-powered automatic waste sorting system integrating an ESP32-S3 CAM, a custom-trained object detection model, and a DFRobot 1 kg weighing sensor with I2C communication to support intelligent waste identification, weight measurement, and automated sorting.",
+  "description": "Developed during an internship at CV Omah IoT, this project focuses on integrating artificial intelligence, computer vision, and embedded systems to automate waste identification and sorting.\n\nThe system utilizes an ESP32-S3 CAM as a microcontroller and image acquisition device. A custom object detection model was independently developed and trained to identify waste objects based on their visual characteristics.\n\nThe system also integrates a DFRobot weighing sensor with a maximum capacity of 1 kg, communicating through the I2C protocol to acquire waste weight measurements. Visual detection and weight measurement are integrated to support the automated waste sorting process.\n\nThe development process involves AI model development and training, camera integration, sensor communication, microcontroller programming, hardware assembly, system integration, and functional testing.\n\nThis project demonstrates the practical application of artificial intelligence and computer vision in an embedded automation system, contributing to the development of intelligent waste management solutions.",
+  "background": "Conventional waste sorting often relies on manual identification and separation, which can be time-consuming and inconsistent. This project explores the integration of artificial intelligence, computer vision, weight measurement, and embedded automation to support more intelligent and efficient waste sorting processes.",
+  "objectives": [],
+  "contribution": "Played a major role in the development of the AI-based automatic waste sorting system, including independently developing and training a custom object detection model, integrating the ESP32-S3 CAM, implementing I2C communication with the DFRobot weighing sensor, hardware assembly, system integration, functional testing, and troubleshooting.",
+  "categories": [
+    "IoT & Embedded Systems"
+  ],
+  "cover": "/uploads/whatsapp-image-2026-12-13-at-19.58.38.jpeg",
+  "gallery": [
+    {
+      "image": "/uploads/whatsapp-image-2026-12-13-at-19.47.52.jpeg",
+      "alt": "Dokumentasi",
+      "altId": ""
+    },
+    {
+      "image": "/uploads/whatsapp-image-2026-12-13-at-19.47.52-1-.jpeg",
+      "alt": "Dokumentasi"
+    },
+    {
+      "image": "/uploads/whatsapp-image-2026-12-13-at-17.06.27-2-.jpeg",
+      "alt": "Dokumentasi"
+    }
+  ],
+  "status": "Internship Project",
+  "featured": true,
+  "order": 3,
+  "visible": true,
+  "indonesian": {
+    "title": "Sistem Pemilah Sampah Otomatis Berbasis AI",
+    "summary": "Sistem pemilah sampah otomatis berbasis AI yang mengintegrasikan ESP32-S3 CAM, model object detection yang dilatih secara mandiri, serta sensor timbangan DFRobot berkapasitas 1 kg dengan komunikasi I2C untuk mendukung identifikasi, pengukuran berat, dan pemilahan sampah secara otomatis.",
+    "description": "Proyek ini dikembangkan selama pelaksanaan magang di CV Omah IoT dengan berfokus pada integrasi kecerdasan buatan, computer vision, dan sistem tertanam untuk mengotomatiskan proses identifikasi dan pemilahan sampah.\n\nSistem menggunakan ESP32-S3 CAM sebagai mikrokontroler sekaligus perangkat akuisisi citra. Model object detection dikembangkan dan dilatih secara mandiri untuk mengidentifikasi objek sampah berdasarkan karakteristik visualnya.\n\nSistem juga mengintegrasikan sensor timbangan DFRobot dengan kapasitas maksimum 1 kg yang menggunakan protokol komunikasi I2C untuk memperoleh data pengukuran berat sampah. Hasil deteksi visual dan pengukuran berat diintegrasikan untuk mendukung proses pemilahan sampah secara otomatis.\n\nProses pengembangan meliputi pembuatan dan pelatihan model AI, integrasi kamera, komunikasi sensor, pemrograman mikrokontroler, perakitan perangkat keras, integrasi sistem, serta pengujian fungsional.\n\nProyek ini menunjukkan penerapan praktis kecerdasan buatan dan computer vision dalam sistem otomasi berbasis perangkat tertanam guna mendukung pengembangan solusi pengelolaan sampah yang cerdas.",
+    "background": "Pemilahan sampah konvensional sering mengandalkan proses identifikasi dan pemisahan secara manual yang membutuhkan waktu serta dapat menghasilkan tingkat konsistensi yang berbeda. Proyek ini menerapkan integrasi kecerdasan buatan, computer vision, pengukuran berat, dan otomasi berbasis sistem tertanam untuk mendukung proses pemilahan sampah yang lebih cerdas dan efisien.",
+    "objectives": [],
+    "status": "",
+    "categories": [],
+    "contribution": "Berperan utama dalam pengembangan sistem pemilah sampah otomatis berbasis AI, termasuk mengembangkan dan melatih model object detection secara mandiri, mengintegrasikan ESP32-S3 CAM, mengimplementasikan komunikasi I2C dengan sensor timbangan DFRobot, melakukan perakitan perangkat keras, integrasi sistem, pengujian fungsional, serta troubleshooting."
+  }
+}

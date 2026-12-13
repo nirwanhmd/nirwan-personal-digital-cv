@@ -1,0 +1,12 @@
+{
+  "name": "Responsibility",
+  "category": "Soft Skills",
+  "description": "Taking ownership of assigned tasks and maintaining accountability.",
+  "order": 5,
+  "visible": true,
+  "indonesian": {
+    "name": "Tanggung Jawab",
+    "description": "Mengambil tanggung jawab atas tugas yang diberikan dan menjaga akuntabilitas.",
+    "category": "Keahlian Nonteknis"
+  }
+}

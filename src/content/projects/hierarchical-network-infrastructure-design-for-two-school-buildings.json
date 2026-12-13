@@ -1,0 +1,25 @@
+{
+  "title": "Hierarchical Network Infrastructure Design for Two School Buildings",
+  "summary": "A multi-building network infrastructure design using Cisco Packet Tracer, implementing a three-tier hierarchical network architecture to support wired and wireless connectivity across two school buildings.",
+  "description": "Developed as a major academic project for the Advanced Computer Networking I course at Politeknik Negeri Semarang, this project focuses on designing and simulating network infrastructure for two school buildings, each consisting of three floors.\n\nThe network adopts a three-tier hierarchical architecture consisting of Core, Distribution, and Access layers. This architecture provides a structured approach to network organization, scalability, connectivity management, and redundancy planning.\n\nThe infrastructure integrates routers, multilayer switches, access switches, wireless access points, servers, and various end-user devices. Both wired and wireless connections are incorporated to accommodate different connectivity requirements throughout the buildings.\n\nCisco Packet Tracer is used as the simulation environment for network topology development, device configuration, and connectivity evaluation. This project demonstrates the practical application of hierarchical network design, network infrastructure planning, and computer networking principles in a multi-building educational environment.",
+  "background": "Educational institutions require reliable, scalable, and well-structured network infrastructure to support academic activities and digital connectivity. This project explores the application of hierarchical network architecture to accommodate wired and wireless connectivity requirements across multiple floors and school buildings.",
+  "contribution": "Contributed to network infrastructure planning, hierarchical topology design, network device selection, IP addressing, device configuration, and connectivity testing using Cisco Packet Tracer.",
+  "categories": [
+    "Computer Networking"
+  ],
+  "cover": "/uploads/whatsapp-image-2026-12-13-at-16.23.49.jpeg",
+  "gallery": [],
+  "status": "Computer Networking",
+  "repositoryUrl": "",
+  "documentationUrl": "https://drive.google.com/file/d/13UgBqKekYNonoEs9mqZwnJriuKTxcrVf/view?usp=drivesdk",
+  "featured": false,
+  "order": 1000,
+  "visible": true,
+  "indonesian": {
+    "title": "Perancangan Infrastruktur Jaringan Hierarkis untuk Dua Gedung Sekolah",
+    "summary": "Perancangan infrastruktur jaringan antargedung menggunakan Cisco Packet Tracer dengan menerapkan arsitektur jaringan hierarkis tiga lapisan untuk mendukung konektivitas kabel dan nirkabel pada dua gedung sekolah.",
+    "description": "Proyek ini dikembangkan sebagai tugas besar mata kuliah Jaringan Komputer Lanjut I di Politeknik Negeri Semarang dengan berfokus pada perancangan dan simulasi infrastruktur jaringan untuk dua gedung sekolah yang masing-masing terdiri dari tiga lantai.\n\nJaringan menerapkan arsitektur hierarkis tiga lapisan yang terdiri dari Core Layer, Distribution Layer, dan Access Layer. Arsitektur ini memberikan pendekatan terstruktur dalam pengorganisasian jaringan, skalabilitas, pengelolaan konektivitas, dan perencanaan redundansi jaringan.\n\nInfrastruktur jaringan mengintegrasikan router, multilayer switch, access switch, wireless access point, server, serta berbagai perangkat pengguna. Koneksi kabel dan nirkabel diterapkan untuk mengakomodasi kebutuhan konektivitas yang berbeda pada setiap bagian gedung.\n\nCisco Packet Tracer digunakan sebagai lingkungan simulasi untuk pengembangan topologi jaringan, konfigurasi perangkat, dan evaluasi konektivitas. Proyek ini menunjukkan penerapan praktis perancangan jaringan hierarkis, perencanaan infrastruktur jaringan, serta prinsip jaringan komputer dalam lingkungan pendidikan antargedung.",
+    "contribution": "Berkontribusi dalam perencanaan infrastruktur jaringan, perancangan topologi hierarkis, pemilihan perangkat jaringan, pengalamatan IP, konfigurasi perangkat, serta pengujian konektivitas menggunakan Cisco Packet Tracer.",
+    "background": "Institusi pendidikan membutuhkan infrastruktur jaringan yang andal, skalabel, dan terstruktur untuk mendukung kegiatan akademik serta konektivitas digital. Proyek ini menerapkan arsitektur jaringan hierarkis untuk mengakomodasi kebutuhan konektivitas kabel dan nirkabel pada beberapa lantai dan gedung sekolah."
+  }
+}

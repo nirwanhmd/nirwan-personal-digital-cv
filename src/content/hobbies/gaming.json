@@ -1,0 +1,17 @@
+{
+  "name": "Gaming",
+  "summary": "Exploring virtual worlds, strategy, and creativity.",
+  "description": "Gaming is one of my favorite ways to unwind, explore virtual worlds, and enjoy new challenges. I appreciate the combination of strategy, creativity, entertainment, and interaction that games offer.",
+  "category": "Entertainment",
+  "cover": "/uploads/afe.png",
+  "gallery": [],
+  "iconKey": "art",
+  "order": 3,
+  "visible": true,
+  "indonesian": {
+    "name": "Bermain Gim",
+    "summary": "Menjelajahi dunia virtual, strategi, dan kreativitas.",
+    "description": "Bermain gim adalah salah satu cara favorit saya untuk melepas penat, menjelajahi dunia virtual, dan menikmati tantangan baru. Saya menyukai perpaduan strategi, kreativitas, hiburan, dan interaksi yang ditawarkan oleh gim.",
+    "category": "Hiburan"
+  }
+}

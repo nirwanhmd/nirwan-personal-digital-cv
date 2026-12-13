@@ -1,0 +1,37 @@
+{
+  "title": "IoT-Based Gas Leak and Fire Detection Monitoring System",
+  "summary": "An ESP32-based IoT monitoring system designed to detect gas leaks and fire hazards in real time, integrating gas and flame sensors, GPS location tracking, audible alerts, and a web-based monitoring interface.",
+  "description": "This project focuses on developing an Internet of Things (IoT) monitoring system for the early detection of gas leaks and fire hazards to support environmental safety.\n\nThe system utilizes an ESP32 microcontroller integrated with an MQ-2 gas sensor and a flame sensor to monitor potential hazardous conditions. A GPS module provides geographical location information, while a buzzer delivers local audible alerts when hazardous conditions are detected.\n\nSensor data is transmitted through an internet connection to support real-time monitoring through a web-based interface. The system incorporates Firebase and database management using phpMyAdmin for data integration and management.\n\nThe development process includes electronic schematic design using EasyEDA, hardware assembly, sensor integration, microcontroller programming, web-based monitoring integration, enclosure development, and functional testing.\n\nThis project demonstrates the practical integration of embedded systems, IoT communication, electronic circuit design, database management, and web technologies into an interconnected safety monitoring solution.",
+  "background": "Gas leaks and fire hazards can pose significant risks to human safety and property, particularly when they are not detected at an early stage. This project explores the application of IoT technology to support early hazard detection through integrated sensors, local warning mechanisms, and remote monitoring capabilities.",
+  "contribution": "Contributed to electronic circuit design, ESP32 programming, sensor and GPS module integration, hardware assembly, IoT data communication, web monitoring integration, and functional system testing.",
+  "categories": [
+    "IoT & Embedded Systems"
+  ],
+  "cover": "/uploads/whatsapp-image-2026-12-13-at-16.50.43.jpeg",
+  "gallery": [
+    {
+      "image": "/uploads/whatsapp-image-2026-12-13-at-16.43.53.jpeg",
+      "alt": "Dokumentasi"
+    },
+    {
+      "image": "/uploads/whatsapp-image-2026-12-13-at-16.43.10.jpeg",
+      "alt": "Dokumentasi"
+    },
+    {
+      "image": "/uploads/whatsapp-image-2026-12-13-at-16.43.10-2-.jpeg",
+      "alt": "Dokumentasi"
+    }
+  ],
+  "status": "Academic Project",
+  "date": "2025",
+  "featured": false,
+  "order": 1000,
+  "visible": true,
+  "indonesian": {
+    "title": "Sistem Monitoring dan Deteksi Kebocoran Gas serta Api Berbasis IoT",
+    "summary": "Sistem monitoring IoT berbasis ESP32 yang dirancang untuk mendeteksi kebocoran gas dan potensi kebakaran secara real-time dengan mengintegrasikan sensor gas dan api, informasi lokasi GPS, peringatan suara, serta antarmuka monitoring berbasis web.",
+    "description": "Proyek ini berfokus pada pengembangan sistem monitoring berbasis Internet of Things (IoT) untuk mendeteksi kebocoran gas dan potensi kebakaran secara dini guna mendukung keamanan lingkungan.\n\nSistem menggunakan mikrokontroler ESP32 yang terintegrasi dengan sensor gas MQ-2 dan flame sensor untuk memantau kondisi yang berpotensi membahayakan. Modul GPS menyediakan informasi lokasi geografis, sedangkan buzzer memberikan peringatan suara secara lokal ketika kondisi berbahaya terdeteksi.\n\nData sensor dikirimkan melalui koneksi internet untuk mendukung pemantauan secara real-time melalui antarmuka berbasis web. Sistem memanfaatkan Firebase dan pengelolaan basis data melalui phpMyAdmin untuk mendukung integrasi serta pengelolaan data.\n\nProses pengembangan meliputi perancangan skematik elektronika menggunakan EasyEDA, perakitan perangkat keras, integrasi sensor, pemrograman mikrokontroler, integrasi monitoring berbasis web, pembuatan casing perangkat, serta pengujian fungsional.\n\nProyek ini menunjukkan penerapan praktis sistem tertanam, komunikasi IoT, perancangan rangkaian elektronika, pengelolaan basis data, dan teknologi web dalam suatu solusi monitoring keamanan yang saling terintegrasi.",
+    "background": "Kebocoran gas dan potensi kebakaran dapat menimbulkan risiko terhadap keselamatan manusia dan lingkungan, terutama apabila tidak terdeteksi sejak dini. Proyek ini menerapkan teknologi IoT untuk mendukung deteksi dini kondisi berbahaya melalui integrasi sensor, mekanisme peringatan lokal, serta kemampuan pemantauan jarak jauh.",
+    "contribution": "Berkontribusi dalam perancangan rangkaian elektronika, pemrograman ESP32, integrasi sensor dan modul GPS, perakitan perangkat keras, komunikasi data IoT, integrasi monitoring berbasis web, serta pengujian fungsional sistem."
+  }
+}

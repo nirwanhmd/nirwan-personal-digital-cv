@@ -1,0 +1,345 @@
+# The local bootstrap supplies its proxy backend. Configure the approved backend separately before production.
+media_folder: public/uploads
+public_folder: /uploads
+publish_mode: simple
+show_preview_links: false
+collections:
+  - name: portfolio
+    label: "Pengaturan portofolio"
+    format: json
+    editor: { preview: false }
+    files:
+      - name: profile
+        label: "Profil"
+        file: "src/content/profile.json"
+        fields:
+          - {"label":"Nama lengkap","name":"name","widget":"string","required":true}
+          - {"label":"Tagline profesional (EN)","name":"tagline","widget":"string","required":false}
+          - {"label":"Perkenalan singkat (EN)","name":"summary","widget":"text","required":false}
+          - {"label":"Foto profil","name":"portrait","widget":"image","required":false,"choose_url":false}
+          - {"label":"Teks alternatif gambar (EN)","name":"portraitAlt","widget":"string","required":false}
+          - {"label":"Lokasi publik (EN)","name":"location","widget":"string","required":false,"hint":"Gunakan lokasi publik seperti kota atau provinsi."}
+          - {"label":"Tautan sosial","name":"socialLinks","widget":"list","required":false,"fields":[{"label":"Label tautan (EN)","name":"label","widget":"string","required":true},{"label":"URL","name":"url","widget":"string","required":true,"pattern":["^https://[^\\s/]+(?:/[^\\s]*)?$","Masukkan URL HTTPS lengkap."]},{"label":"Label tautan (ID)","name":"labelId","widget":"string","required":false}]}
+          - label: "Terjemahan Bahasa Indonesia (ID)"
+            name: indonesian
+            widget: object
+            required: false
+            collapsed: true
+            hint: "Kosongkan field opsional untuk memakai isi sumber pada bagian EN di atas."
+            fields:
+              - {"label":"Tagline profesional (ID)","name":"tagline","widget":"string","required":false}
+              - {"label":"Perkenalan singkat (ID)","name":"summary","widget":"text","required":false}
+              - {"label":"Teks alternatif gambar (ID)","name":"portraitAlt","widget":"string","required":false}
+              - {"label":"Lokasi publik (ID)","name":"location","widget":"string","required":false}
+      - name: about
+        label: "Tentang Saya"
+        file: "src/content/about.json"
+        fields:
+          - {"label":"Latar belakang (EN)","name":"background","widget":"text","required":false}
+          - {"label":"Minat (EN)","name":"interests","widget":"list","required":false,"collapsed":false,"field":{"label":"Butir","name":"item","widget":"string","required":true}}
+          - {"label":"Karakteristik (EN)","name":"characteristics","widget":"list","required":false,"field":{"label":"Butir","name":"item","widget":"string","required":true}}
+          - {"label":"Tujuan karier (EN)","name":"careerGoals","widget":"text","required":false}
+          - label: "Terjemahan Bahasa Indonesia (ID)"
+            name: indonesian
+            widget: object
+            required: false
+            collapsed: true
+            hint: "Kosongkan field opsional untuk memakai isi sumber pada bagian EN di atas."
+            fields:
+              - {"label":"Latar belakang (ID)","name":"background","widget":"text","required":false}
+              - {"label":"Minat (ID)","name":"interests","widget":"list","required":false,"field":{"label":"Butir","name":"item","widget":"string","required":true}}
+              - {"label":"Karakteristik (ID)","name":"characteristics","widget":"list","required":false,"field":{"label":"Butir","name":"item","widget":"string","required":true}}
+              - {"label":"Tujuan karier (ID)","name":"careerGoals","widget":"text","required":false}
+      - name: contact
+        label: "Kontak"
+        file: "src/content/contact.json"
+        fields:
+          - {"label":"Email profesional","name":"email","widget":"string","required":false,"pattern":["^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\\.[a-zA-Z]{2,}$","Masukkan alamat email yang valid."]}
+          - {"label":"LinkedIn","name":"linkedin","widget":"string","required":false,"pattern":["^https://[^\\s/]+(?:/[^\\s]*)?$","Masukkan URL HTTPS lengkap."]}
+          - {"label":"GitHub","name":"github","widget":"string","required":false,"pattern":["^https://[^\\s/]+(?:/[^\\s]*)?$","Masukkan URL HTTPS lengkap."]}
+          - {"label":"Tautan kontak lainnya","name":"links","widget":"list","required":false,"fields":[{"label":"Label tautan (EN)","name":"label","widget":"string","required":true},{"label":"URL","name":"url","widget":"string","required":true,"pattern":["^https://[^\\s/]+(?:/[^\\s]*)?$","Masukkan URL HTTPS lengkap."]},{"label":"Label tautan (ID)","name":"labelId","widget":"string","required":false}]}
+          - {"label":"Deskripsi (EN)","name":"description","widget":"text","required":false}
+          - label: "Terjemahan Bahasa Indonesia (ID)"
+            name: indonesian
+            widget: object
+            required: false
+            collapsed: true
+            hint: "Kosongkan field opsional untuk memakai isi sumber pada bagian EN di atas."
+            fields:
+              - {"label":"Deskripsi (ID)","name":"description","widget":"text","required":false}
+      - name: cv
+        label: "Dokumen CV"
+        file: "src/content/cv.json"
+        fields:
+          - {"label":"CV PDF","name":"file","widget":"file","required":false,"choose_url":false,"hint":"Unggah berkas PDF yang telah disetujui untuk ditampilkan."}
+          - {"label":"Pembaruan terakhir","name":"updatedDate","widget":"string","required":false,"pattern":["^\\d{4}(?:-(?:0[1-9]|1[0-2])(?:-(?:0[1-9]|[12]\\d|3[01]))?)?$","Gunakan YYYY, YYYY-MM, atau YYYY-MM-DD."]}
+          - {"label":"Tampilkan tombol unduh","name":"showDownload","widget":"boolean","required":false,"default":false}
+      - name: settings
+        label: "Pengaturan situs"
+        file: "src/content/settings.json"
+        fields:
+          - {"label":"Judul situs (EN)","name":"siteTitle","widget":"string","required":false}
+          - {"label":"Deskripsi meta (EN)","name":"metaDescription","widget":"text","required":false}
+          - {"label":"Gambar untuk berbagi","name":"socialImage","widget":"image","required":false,"choose_url":false}
+          - {"label":"Teks kaki halaman (EN)","name":"footerText","widget":"text","required":false}
+          - {"label":"Tampilkan pencapaian","name":"showAchievements","widget":"boolean","required":false,"default":false}
+          - label: "Terjemahan Bahasa Indonesia (ID)"
+            name: indonesian
+            widget: object
+            required: false
+            collapsed: true
+            hint: "Kosongkan field opsional untuk memakai isi sumber pada bagian EN di atas."
+            fields:
+              - {"label":"Judul situs (ID)","name":"siteTitle","widget":"string","required":false}
+              - {"label":"Deskripsi meta (ID)","name":"metaDescription","widget":"text","required":false}
+              - {"label":"Teks kaki halaman (ID)","name":"footerText","widget":"text","required":false}
+
+  - name: education
+    label: "Pendidikan"
+    label_singular: "Entri pendidikan"
+    folder: "src/content/education"
+    create: true
+    delete: true
+    extension: "json"
+    format: "json"
+    identifier_field: "institution"
+    slug: "{{slug}}"
+    editor: {"preview":false}
+    fields:
+      - {"label":"Institusi","name":"institution","widget":"string","required":true,"pattern":["^\\S(?:[\\s\\S]*\\S)?$","Masukkan nama tanpa spasi di awal atau akhir."]}
+      - {"label":"Program studi (EN)","name":"program","widget":"string","required":true,"pattern":["^\\S(?:[\\s\\S]*\\S)?$","Masukkan nama tanpa spasi di awal atau akhir."]}
+      - {"label":"Tanggal mulai","name":"startDate","widget":"string","required":false,"pattern":["^\\d{4}(?:-(?:0[1-9]|1[0-2])(?:-(?:0[1-9]|[12]\\d|3[01]))?)?$","Gunakan YYYY, YYYY-MM, atau YYYY-MM-DD."]}
+      - {"label":"Tanggal selesai","name":"endDate","widget":"string","required":false,"pattern":["^\\d{4}(?:-(?:0[1-9]|1[0-2])(?:-(?:0[1-9]|[12]\\d|3[01]))?)?$","Gunakan YYYY, YYYY-MM, atau YYYY-MM-DD."]}
+      - {"label":"Sedang ditempuh","name":"current","widget":"boolean","required":false,"default":false}
+      - {"label":"Deskripsi (EN)","name":"description","widget":"text","required":false}
+      - {"label":"Logo institusi","name":"logo","widget":"image","required":false,"choose_url":false}
+      - {"label":"Teks alternatif gambar (EN)","name":"logoAlt","widget":"string","required":false}
+      - {"label":"Urutan tampil","name":"order","widget":"number","required":false,"value_type":"int","min":0,"default":1000,"hint":"Angka yang lebih kecil tampil lebih dahulu."}
+      - {"label":"Tampilkan di portofolio","name":"visible","widget":"boolean","required":false,"default":true}
+      - label: "Terjemahan Bahasa Indonesia (ID)"
+        name: indonesian
+        widget: object
+        required: false
+        collapsed: true
+        hint: "Kosongkan field opsional untuk memakai isi sumber pada bagian EN di atas."
+        fields:
+          - {"label":"Program studi (ID)","name":"program","widget":"string","required":false}
+          - {"label":"Deskripsi (ID)","name":"description","widget":"text","required":false}
+          - {"label":"Teks alternatif gambar (ID)","name":"logoAlt","widget":"string","required":false}
+
+  - name: skills
+    label: "Keahlian"
+    label_singular: "Keahlian"
+    folder: "src/content/skills"
+    create: true
+    delete: true
+    extension: "json"
+    format: "json"
+    identifier_field: "name"
+    slug: "{{slug}}"
+    editor: {"preview":false}
+    fields:
+      - {"label":"Nama keahlian (EN)","name":"name","widget":"string","required":true,"pattern":["^\\S(?:[\\s\\S]*\\S)?$","Masukkan nama tanpa spasi di awal atau akhir."]}
+      - {"label":"Kategori keahlian (EN)","name":"category","widget":"string","required":true,"pattern":["^\\S(?:[\\s\\S]*\\S)?$","Masukkan nama tanpa spasi di awal atau akhir."]}
+      - {"label":"Deskripsi (EN)","name":"description","widget":"text","required":false}
+      - {"label":"Kode ikon","name":"iconKey","widget":"string","required":false}
+      - {"label":"Urutan tampil","name":"order","widget":"number","required":false,"value_type":"int","min":0,"default":1000,"hint":"Angka yang lebih kecil tampil lebih dahulu."}
+      - {"label":"Tampilkan di portofolio","name":"visible","widget":"boolean","required":false,"default":true}
+      - label: "Terjemahan Bahasa Indonesia (ID)"
+        name: indonesian
+        widget: object
+        required: false
+        collapsed: true
+        hint: "Kosongkan field opsional untuk memakai isi sumber pada bagian EN di atas."
+        fields:
+          - {"label":"Nama keahlian (ID)","name":"name","widget":"string","required":false}
+          - {"label":"Kategori keahlian (ID)","name":"category","widget":"string","required":false}
+          - {"label":"Deskripsi (ID)","name":"description","widget":"text","required":false}
+
+  - name: experience
+    label: "Pengalaman"
+    label_singular: "Entri pengalaman"
+    folder: "src/content/experience"
+    create: true
+    delete: true
+    extension: "json"
+    format: "json"
+    identifier_field: "organization"
+    slug: "{{slug}}"
+    editor: {"preview":false}
+    fields:
+      - {"label":"Organisasi","name":"organization","widget":"string","required":true,"pattern":["^\\S(?:[\\s\\S]*\\S)?$","Masukkan nama tanpa spasi di awal atau akhir."]}
+      - {"label":"Jabatan (EN)","name":"role","widget":"string","required":true,"pattern":["^\\S(?:[\\s\\S]*\\S)?$","Masukkan nama tanpa spasi di awal atau akhir."]}
+      - {"label":"Kategori (EN)","name":"category","widget":"string","required":false}
+      - {"label":"Tanggal mulai","name":"startDate","widget":"string","required":false,"pattern":["^\\d{4}(?:-(?:0[1-9]|1[0-2])(?:-(?:0[1-9]|[12]\\d|3[01]))?)?$","Gunakan YYYY, YYYY-MM, atau YYYY-MM-DD."]}
+      - {"label":"Tanggal selesai","name":"endDate","widget":"string","required":false,"pattern":["^\\d{4}(?:-(?:0[1-9]|1[0-2])(?:-(?:0[1-9]|[12]\\d|3[01]))?)?$","Gunakan YYYY, YYYY-MM, atau YYYY-MM-DD."]}
+      - {"label":"Masih berlangsung","name":"ongoing","widget":"boolean","required":false,"default":false}
+      - {"label":"Tanggung jawab (EN)","name":"responsibilities","widget":"list","required":false,"field":{"label":"Butir","name":"item","widget":"string","required":true}}
+      - {"label":"Kontribusi (EN)","name":"contributions","widget":"list","required":false,"field":{"label":"Butir","name":"item","widget":"string","required":true}}
+      - {"label":"Gambar pendukung","name":"images","widget":"list","required":false,"fields":[{"label":"Gambar","name":"image","widget":"image","required":true,"choose_url":false},{"label":"Teks alternatif (EN)","name":"alt","widget":"string","required":true},{"label":"Teks alternatif (ID)","name":"altId","widget":"string","required":false}]}
+      - {"label":"Urutan tampil","name":"order","widget":"number","required":false,"value_type":"int","min":0,"default":1000,"hint":"Angka yang lebih kecil tampil lebih dahulu."}
+      - {"label":"Tampilkan di portofolio","name":"visible","widget":"boolean","required":false,"default":true}
+      - label: "Terjemahan Bahasa Indonesia (ID)"
+        name: indonesian
+        widget: object
+        required: false
+        collapsed: true
+        hint: "Kosongkan field opsional untuk memakai isi sumber pada bagian EN di atas."
+        fields:
+          - {"label":"Jabatan (ID)","name":"role","widget":"string","required":false}
+          - {"label":"Kategori (ID)","name":"category","widget":"string","required":false}
+          - {"label":"Tanggung jawab (ID)","name":"responsibilities","widget":"list","required":false,"field":{"label":"Butir","name":"item","widget":"string","required":true}}
+          - {"label":"Kontribusi (ID)","name":"contributions","widget":"list","required":false,"field":{"label":"Butir","name":"item","widget":"string","required":true}}
+
+  - name: projects
+    label: "Proyek"
+    label_singular: "Proyek"
+    folder: "src/content/projects"
+    create: true
+    delete: true
+    extension: "json"
+    format: "json"
+    identifier_field: "title"
+    slug: "{{slug}}"
+    editor: {"preview":false}
+    fields:
+      - {"label":"Judul proyek (EN)","name":"title","widget":"string","required":true,"pattern":["^\\S(?:[\\s\\S]*\\S)?$","Masukkan nama tanpa spasi di awal atau akhir."]}
+      - {"label":"Deskripsi singkat (EN)","name":"summary","widget":"text","required":false}
+      - {"label":"Deskripsi lengkap (EN)","name":"description","widget":"text","required":false}
+      - {"label":"Latar belakang (EN)","name":"background","widget":"text","required":false}
+      - {"label":"Tujuan (EN)","name":"objectives","widget":"list","required":false,"field":{"label":"Butir","name":"item","widget":"string","required":true}}
+      - {"label":"Kontribusi pribadi (EN)","name":"contribution","widget":"text","required":false}
+      - {"label":"Kategori proyek (EN)","name":"categories","widget":"list","required":false,"field":{"label":"Butir","name":"item","widget":"string","required":true}}
+      - {"label":"Teknologi yang digunakan","name":"stack","widget":"list","required":false,"field":{"label":"Butir","name":"item","widget":"string","required":true}}
+      - {"label":"Gambar sampul","name":"cover","widget":"image","required":false,"choose_url":false}
+      - {"label":"Teks alternatif gambar (EN)","name":"coverAlt","widget":"string","required":false}
+      - {"label":"Galeri gambar","name":"gallery","widget":"list","required":false,"fields":[{"label":"Gambar","name":"image","widget":"image","required":true,"choose_url":false},{"label":"Teks alternatif (EN)","name":"alt","widget":"string","required":true},{"label":"Teks alternatif (ID)","name":"altId","widget":"string","required":false}]}
+      - {"label":"Status proyek (EN)","name":"status","widget":"string","required":false}
+      - {"label":"Tanggal proyek","name":"date","widget":"string","required":false,"pattern":["^\\d{4}(?:-(?:0[1-9]|1[0-2])(?:-(?:0[1-9]|[12]\\d|3[01]))?)?$","Gunakan YYYY, YYYY-MM, atau YYYY-MM-DD."]}
+      - {"label":"URL repositori","name":"repositoryUrl","widget":"string","required":false,"pattern":["^https://[^\\s/]+(?:/[^\\s]*)?$","Masukkan URL HTTPS lengkap."]}
+      - {"label":"URL demo langsung","name":"demoUrl","widget":"string","required":false,"pattern":["^https://[^\\s/]+(?:/[^\\s]*)?$","Masukkan URL HTTPS lengkap."]}
+      - {"label":"URL dokumentasi","name":"documentationUrl","widget":"string","required":false,"pattern":["^https://[^\\s/]+(?:/[^\\s]*)?$","Masukkan URL HTTPS lengkap."]}
+      - {"label":"Hasil terverifikasi (EN)","name":"results","widget":"text","required":false}
+      - {"label":"Proyek unggulan","name":"featured","widget":"boolean","required":false,"default":false}
+      - {"label":"Urutan tampil","name":"order","widget":"number","required":false,"value_type":"int","min":0,"default":1000,"hint":"Angka yang lebih kecil tampil lebih dahulu."}
+      - {"label":"Tampilkan di portofolio","name":"visible","widget":"boolean","required":false,"default":true}
+      - label: "Terjemahan Bahasa Indonesia (ID)"
+        name: indonesian
+        widget: object
+        required: false
+        collapsed: true
+        hint: "Kosongkan field opsional untuk memakai isi sumber pada bagian EN di atas."
+        fields:
+          - {"label":"Judul proyek (ID)","name":"title","widget":"string","required":false}
+          - {"label":"Deskripsi singkat (ID)","name":"summary","widget":"text","required":false}
+          - {"label":"Deskripsi lengkap (ID)","name":"description","widget":"text","required":false}
+          - {"label":"Latar belakang (ID)","name":"background","widget":"text","required":false}
+          - {"label":"Tujuan (ID)","name":"objectives","widget":"list","required":false,"field":{"label":"Butir","name":"item","widget":"string","required":true}}
+          - {"label":"Kontribusi pribadi (ID)","name":"contribution","widget":"text","required":false}
+          - {"label":"Kategori proyek (ID)","name":"categories","widget":"list","required":false,"hint":"Pasangkan kategori sumber dengan label Indonesia. Salin nama kategori sumber dari daftar EN di atas.","fields":[{"label":"Kategori sumber (EN)","name":"source","widget":"string","required":true},{"label":"Label kategori (ID)","name":"label","widget":"string","required":true}]}
+          - {"label":"Teks alternatif gambar (ID)","name":"coverAlt","widget":"string","required":false}
+          - {"label":"Status proyek (ID)","name":"status","widget":"string","required":false}
+          - {"label":"Hasil terverifikasi (ID)","name":"results","widget":"text","required":false}
+
+  - name: certificates
+    label: "Sertifikat"
+    label_singular: "Sertifikat"
+    folder: "src/content/certificates"
+    create: true
+    delete: true
+    extension: "json"
+    format: "json"
+    identifier_field: "title"
+    slug: "{{slug}}"
+    editor: {"preview":false}
+    fields:
+      - {"label":"Judul resmi sertifikat","name":"title","widget":"string","required":true,"pattern":["^\\S(?:[\\s\\S]*\\S)?$","Masukkan nama tanpa spasi di awal atau akhir."]}
+      - {"label":"Organisasi penerbit","name":"issuer","widget":"string","required":true,"pattern":["^\\S(?:[\\s\\S]*\\S)?$","Masukkan nama tanpa spasi di awal atau akhir."]}
+      - {"label":"Tanggal terbit","name":"issueDate","widget":"string","required":false,"pattern":["^\\d{4}(?:-(?:0[1-9]|1[0-2])(?:-(?:0[1-9]|[12]\\d|3[01]))?)?$","Gunakan YYYY, YYYY-MM, atau YYYY-MM-DD."]}
+      - {"label":"Tanggal kedaluwarsa","name":"expirationDate","widget":"string","required":false,"pattern":["^\\d{4}(?:-(?:0[1-9]|1[0-2])(?:-(?:0[1-9]|[12]\\d|3[01]))?)?$","Gunakan YYYY, YYYY-MM, atau YYYY-MM-DD."]}
+      - {"label":"Gambar sertifikat","name":"image","widget":"image","required":false,"choose_url":false}
+      - {"label":"Teks alternatif gambar (EN)","name":"imageAlt","widget":"string","required":false}
+      - {"label":"URL kredensial","name":"credentialUrl","widget":"string","required":false,"pattern":["^https://[^\\s/]+(?:/[^\\s]*)?$","Masukkan URL HTTPS lengkap."]}
+      - {"label":"Kategori (EN)","name":"category","widget":"string","required":false}
+      - {"label":"Deskripsi (EN)","name":"description","widget":"text","required":false}
+      - {"label":"Urutan tampil","name":"order","widget":"number","required":false,"value_type":"int","min":0,"default":1000,"hint":"Angka yang lebih kecil tampil lebih dahulu."}
+      - {"label":"Tampilkan di portofolio","name":"visible","widget":"boolean","required":false,"default":true}
+      - label: "Terjemahan Bahasa Indonesia (ID)"
+        name: indonesian
+        widget: object
+        required: false
+        collapsed: true
+        hint: "Kosongkan field opsional untuk memakai isi sumber pada bagian EN di atas."
+        fields:
+          - {"label":"Teks alternatif gambar (ID)","name":"imageAlt","widget":"string","required":false}
+          - {"label":"Kategori (ID)","name":"category","widget":"string","required":false}
+          - {"label":"Deskripsi (ID)","name":"description","widget":"text","required":false}
+
+  - name: hobbies
+    label: "Hobi dan Minat"
+    label_singular: "Hobi atau minat"
+    folder: "src/content/hobbies"
+    create: true
+    delete: true
+    extension: "json"
+    format: "json"
+    identifier_field: "name"
+    slug: "{{slug}}"
+    editor: {"preview":false}
+    fields:
+      - {"label":"Nama hobi (EN)","name":"name","widget":"string","required":true,"pattern":["^\\S(?:[\\s\\S]*\\S)?$","Masukkan nama tanpa spasi di awal atau akhir."]}
+      - {"label":"Deskripsi singkat (EN)","name":"summary","widget":"text","required":true}
+      - {"label":"Deskripsi lengkap (EN)","name":"description","widget":"text","required":false}
+      - {"label":"Kategori (EN)","name":"category","widget":"string","required":false}
+      - {"label":"Gambar sampul","name":"cover","widget":"image","required":false,"choose_url":false}
+      - {"label":"Teks alternatif sampul (EN)","name":"coverAlt","widget":"string","required":false,"hint":"Jelaskan isi gambar sampul."}
+      - {"label":"Galeri gambar","name":"gallery","widget":"list","required":false,"fields":[{"label":"Gambar","name":"image","widget":"image","required":true,"choose_url":false},{"label":"Teks alternatif (EN)","name":"alt","widget":"string","required":true},{"label":"Teks alternatif (ID)","name":"altId","widget":"string","required":false}]}
+      - {"label":"Ikon","name":"iconKey","widget":"select","required":false,"options":[{"label":"Seni","value":"art"},{"label":"Musik","value":"music"},{"label":"Kegiatan alam","value":"outdoors"},{"label":"Fotografi","value":"camera"},{"label":"Membaca","value":"book"},{"label":"Perjalanan","value":"travel"},{"label":"Menulis","value":"writing"}]}
+      - {"label":"Urutan tampil","name":"order","widget":"number","required":false,"value_type":"int","min":0,"default":1000,"hint":"Angka yang lebih kecil tampil lebih dahulu."}
+      - {"label":"Tampilkan di portofolio","name":"visible","widget":"boolean","required":false,"default":true}
+      - label: "Terjemahan Bahasa Indonesia (ID)"
+        name: indonesian
+        widget: object
+        required: false
+        collapsed: true
+        hint: "Kosongkan field opsional untuk memakai isi sumber pada bagian EN di atas."
+        fields:
+          - {"label":"Nama hobi (ID)","name":"name","widget":"string","required":false}
+          - {"label":"Deskripsi singkat (ID)","name":"summary","widget":"text","required":false}
+          - {"label":"Deskripsi lengkap (ID)","name":"description","widget":"text","required":false}
+          - {"label":"Kategori (ID)","name":"category","widget":"string","required":false}
+          - {"label":"Teks alternatif sampul (ID)","name":"coverAlt","widget":"string","required":false}
+
+  - name: achievements
+    label: "Pencapaian"
+    label_singular: "Pencapaian"
+    folder: "src/content/achievements"
+    create: true
+    delete: true
+    extension: "json"
+    format: "json"
+    identifier_field: "title"
+    slug: "{{slug}}"
+    editor: {"preview":false}
+    fields:
+      - {"label":"Judul pencapaian (EN)","name":"title","widget":"string","required":true,"pattern":["^\\S(?:[\\s\\S]*\\S)?$","Masukkan nama tanpa spasi di awal atau akhir."]}
+      - {"label":"Penerbit","name":"issuer","widget":"string","required":false}
+      - {"label":"Tanggal","name":"date","widget":"string","required":false,"pattern":["^\\d{4}(?:-(?:0[1-9]|1[0-2])(?:-(?:0[1-9]|[12]\\d|3[01]))?)?$","Gunakan YYYY, YYYY-MM, atau YYYY-MM-DD."]}
+      - {"label":"Kategori (EN)","name":"category","widget":"string","required":false}
+      - {"label":"Deskripsi (EN)","name":"description","widget":"text","required":false}
+      - {"label":"Gambar","name":"image","widget":"image","required":false,"choose_url":false}
+      - {"label":"Teks alternatif gambar (EN)","name":"imageAlt","widget":"string","required":false}
+      - {"label":"URL referensi","name":"url","widget":"string","required":false,"pattern":["^https://[^\\s/]+(?:/[^\\s]*)?$","Masukkan URL HTTPS lengkap."]}
+      - {"label":"Urutan tampil","name":"order","widget":"number","required":false,"value_type":"int","min":0,"default":1000,"hint":"Angka yang lebih kecil tampil lebih dahulu."}
+      - {"label":"Tampilkan di portofolio","name":"visible","widget":"boolean","required":false,"default":true}
+      - label: "Terjemahan Bahasa Indonesia (ID)"
+        name: indonesian
+        widget: object
+        required: false
+        collapsed: true
+        hint: "Kosongkan field opsional untuk memakai isi sumber pada bagian EN di atas."
+        fields:
+          - {"label":"Judul pencapaian (ID)","name":"title","widget":"string","required":false}
+          - {"label":"Kategori (ID)","name":"category","widget":"string","required":false}
+          - {"label":"Deskripsi (ID)","name":"description","widget":"text","required":false}
+          - {"label":"Teks alternatif gambar (ID)","name":"imageAlt","widget":"string","required":false}

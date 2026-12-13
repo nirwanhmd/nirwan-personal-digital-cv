@@ -1,0 +1,15 @@
+{
+  "institution": "SMAN 1 Karangdowo",
+  "program": "MIPA",
+  "startDate": "2019",
+  "endDate": "2022",
+  "current": false,
+  "description": "",
+  "logo": "/uploads/robloxscreenshot20250819_184625520.png",
+  "logoAlt": "",
+  "order": 1,
+  "visible": true,
+  "indonesian": {
+    "program": "MIPA"
+  }
+}

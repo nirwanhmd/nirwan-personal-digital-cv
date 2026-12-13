@@ -1,0 +1,14 @@
+{
+  "name": "Sports",
+  "summary": "Staying active, embracing challenges, and enjoying a variety of sports.",
+  "description": "I enjoy a wide variety of sports, especially football, futsal, badminton, running, swimming, and basketball. Staying active is my way of maintaining a healthy lifestyle, challenging myself, and enjoying time with others.",
+  "cover": "/uploads/213.png",
+  "iconKey": "outdoors",
+  "order": 1,
+  "visible": true,
+  "indonesian": {
+    "name": "Olahraga",
+    "summary": "Tetap aktif, menghadapi tantangan, dan menikmati berbagai jenis olahraga.",
+    "description": "Saya menyukai berbagai jenis olahraga, terutama sepak bola, futsal, bulu tangkis, lari, renang, dan bola basket. Terus aktif adalah cara saya menjaga gaya hidup sehat, menantang diri sendiri, dan menikmati waktu bersama orang lain."
+  }
+}

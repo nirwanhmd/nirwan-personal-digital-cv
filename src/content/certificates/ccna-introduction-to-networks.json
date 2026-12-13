@@ -1,0 +1,14 @@
+{
+  "title": "CCNA: Introduction to Networks",
+  "issuer": "Cisco Networking Academy",
+  "issueDate": "2026",
+  "image": "/uploads/ccna-_introduction-to-networks.png",
+  "category": "Networking",
+  "description": "Completed foundational networking coursework covering network architecture, OSI and TCP/IP models, IPv4 and IPv6 addressing, subnetting, Ethernet, and basic router and switch configuration.",
+  "order": 3,
+  "visible": true,
+  "indonesian": {
+    "category": "Jaringan",
+    "description": "Menyelesaikan pembelajaran dasar jaringan yang mencakup arsitektur jaringan, model OSI dan TCP/IP, pengalamatan IPv4 dan IPv6, subnetting, Ethernet, serta konfigurasi dasar router dan switch."
+  }
+}

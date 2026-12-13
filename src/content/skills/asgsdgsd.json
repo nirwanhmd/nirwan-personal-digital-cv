@@ -1,0 +1,12 @@
+{
+  "name": "Teamwork",
+  "category": "Soft Skills",
+  "description": "Collaborating effectively with others to achieve shared objectives.",
+  "order": 1,
+  "visible": true,
+  "indonesian": {
+    "name": "Kerja Sama Tim",
+    "description": "Berkolaborasi secara efektif dengan orang lain untuk mencapai tujuan bersama.",
+    "category": "Keahlian Nonteknis"
+  }
+}

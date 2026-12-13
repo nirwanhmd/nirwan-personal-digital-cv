@@ -1,0 +1,12 @@
+{
+  "name": "Computer Networking",
+  "category": "Hard Skills",
+  "description": "TCP/IP fundamentals, IPv4 addressing, subnetting, switching, routing, VLAN configuration, wireless networking, and Cisco Packet Tracer.",
+  "order": 2,
+  "visible": true,
+  "indonesian": {
+    "name": "Jaringan Komputer",
+    "description": "Dasar-dasar TCP/IP, pengalamatan IPv4, subnetting, switching, routing, konfigurasi VLAN, jaringan nirkabel, dan Cisco Packet Tracer.",
+    "category": "Keahlian Teknis"
+  }
+}

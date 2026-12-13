@@ -1,0 +1,15 @@
+{
+  "institution": "Politeknik Negeri Semarang",
+  "program": "S.Tr. Teknik Telekomunikasi",
+  "startDate": "2023",
+  "endDate": "",
+  "current": true,
+  "description": "",
+  "logo": "/uploads/robloxscreenshot20250819_184625520.png",
+  "logoAlt": "",
+  "order": 2,
+  "visible": true,
+  "indonesian": {
+    "program": "S.Tr. Teknik Telekomunikasi"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Database & Data Management",
+  "category": "Hard Skills",
+  "description": "Firebase Realtime Database, MySQL, phpMyAdmin, and basic database design for connected systems.",
+  "order": 7,
+  "visible": true,
+  "indonesian": {
+    "name": "Basis Data & Manajemen Data",
+    "description": "Firebase Realtime Database, MySQL, phpMyAdmin, dan perancangan basis data dasar untuk sistem yang saling terhubung.",
+    "category": "Keahlian Teknis"
+  }
+}

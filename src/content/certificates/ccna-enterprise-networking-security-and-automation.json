@@ -1,0 +1,14 @@
+{
+  "title": "CCNA: Enterprise Networking, Security, and Automation",
+  "issuer": "Cisco Networking Academy",
+  "issueDate": "2026",
+  "image": "/uploads/ccna-_enterprise_networking-_security-_and_automation_certificate.png",
+  "category": "Networking",
+  "description": "Completed coursework covering enterprise network architecture, routing, WAN technologies, network security, network virtualization, and automation fundamentals.",
+  "order": 2,
+  "visible": true,
+  "indonesian": {
+    "category": "Jaringan",
+    "description": "Menyelesaikan pembelajaran yang mencakup arsitektur jaringan perusahaan, routing, teknologi WAN, keamanan jaringan, virtualisasi jaringan, serta dasar-dasar otomasi."
+  }
+}

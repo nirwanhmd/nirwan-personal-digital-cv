@@ -1,0 +1,12 @@
+{
+  "name": "Discipline",
+  "category": "Soft Skills",
+  "description": "Maintaining consistency, commitment, and professionalism in completing tasks.",
+  "order": 6,
+  "visible": true,
+  "indonesian": {
+    "name": "Kedisiplinan",
+    "description": "Menjaga konsistensi, komitmen, dan profesionalisme dalam menyelesaikan tugas.",
+    "category": "Keahlian Nonteknis"
+  }
+}

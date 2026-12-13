@@ -1,0 +1,23 @@
+{
+  "background": "I am a Telecommunication Engineering student at Politeknik Negeri Semarang with a strong interest in Internet of Things, computer networking, embedded systems, and intelligent technologies.\n\nThrough academic projects and hands-on industry experience, I have developed practical skills in hardware development, sensor integration, network configuration, device testing, and system troubleshooting. I am also expanding my knowledge in artificial intelligence and software development to build more intelligent and integrated solutions.\n\nI enjoy exploring new technologies, solving technical challenges, and turning ideas into practical applications. I value collaboration, adaptability, responsibility, and continuous learning in both personal and professional development.",
+  "interests": [
+    "Telecommunication",
+    "Computer Networking",
+    "Internet of Things",
+    "Artificial Intelligence",
+    "Embedded Systems"
+  ],
+  "characteristics": [],
+  "careerGoals": "To grow as an engineering professional by combining expertise in telecommunication, IoT, networking, and intelligent technologies to develop innovative, reliable, and meaningful solutions that address real-world challenges.",
+  "indonesian": {
+    "background": "Saya mahasiswa Teknik Telekomunikasi di Politeknik Negeri Semarang yang sangat tertarik pada Internet of Things, jaringan komputer, sistem tertanam, dan teknologi cerdas.\n\nMelalui proyek akademik dan pengalaman langsung di industri, saya telah mengembangkan keterampilan praktis dalam pengembangan perangkat keras, integrasi sensor, konfigurasi jaringan, pengujian perangkat, dan pemecahan masalah sistem. Saya juga memperluas pengetahuan di bidang kecerdasan buatan dan pengembangan perangkat lunak untuk membangun solusi yang lebih cerdas dan terintegrasi.\n\nSaya senang mengeksplorasi teknologi baru, memecahkan tantangan teknis, dan menerapkan ide menjadi solusi praktis. Saya menghargai kolaborasi, kemampuan beradaptasi, tanggung jawab, dan pembelajaran berkelanjutan dalam pengembangan diri dan karier.",
+    "interests": [
+      "Telekomunikasi",
+      "Jaringan Komputer",
+      "Internet of Things",
+      "Kecerdasan Buatan",
+      "Sistem Tertanam"
+    ],
+    "careerGoals": "Berkembang sebagai profesional di bidang teknik dengan memadukan keahlian telekomunikasi, IoT, jaringan, dan teknologi cerdas untuk mengembangkan solusi inovatif, andal, dan bermakna bagi tantangan di dunia nyata."
+  }
+}

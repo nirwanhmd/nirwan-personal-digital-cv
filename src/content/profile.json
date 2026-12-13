@@ -1,0 +1,26 @@
+{
+  "name": "Nirwan Hamid",
+  "tagline": "Telecommunication Engineering Student",
+  "summary": "A Telecommunication Engineering student passionate about IoT, computer networks, and intelligent systems, with hands-on experience in hardware development and system integration. Driven by curiosity and a commitment to transforming technology into practical solutions for real-world challenges.",
+  "portrait": "/uploads/1000302537-1-.jpg.jpeg",
+  "portraitAlt": "Hallo World",
+  "location": "Semarang, Central Java, Indonesia",
+  "socialLinks": [
+    {
+      "label": "Instagram",
+      "url": "https://www.instagram.com/nrwnhamid?jplx=MWZhMm9kbmoyejF0Ng==",
+      "labelId": "Instagram"
+    },
+    {
+      "label": "Linkedin",
+      "url": "https://www.linkedin.com/in/nirwan-hamid-a75906382",
+      "labelId": "Linkedin"
+    }
+  ],
+  "indonesian": {
+    "tagline": "Mahasiswa Teknik Telekomunikasi",
+    "summary": "Mahasiswa Teknik Telekomunikasi yang menaruh minat besar pada IoT, jaringan komputer, dan sistem cerdas, dengan pengalaman langsung dalam pengembangan perangkat keras dan integrasi sistem. Didorong oleh rasa ingin tahu dan komitmen untuk menerapkan teknologi sebagai solusi praktis bagi tantangan di dunia nyata.",
+    "portraitAlt": "Halo, dunia",
+    "location": "Semarang, Jawa Tengah, Indonesia"
+  }
+}

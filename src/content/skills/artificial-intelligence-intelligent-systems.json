@@ -1,0 +1,12 @@
+{
+  "name": "Artificial Intelligence & Intelligent Systems",
+  "category": "Hard Skills",
+  "description": "Machine learning fundamentals, data analysis, model evaluation, Agentic AI, large language model integration, Retrieval-Augmented Generation (RAG), and AIoT system design.",
+  "order": 5,
+  "visible": true,
+  "indonesian": {
+    "name": "Kecerdasan Buatan & Sistem Cerdas",
+    "description": "Dasar-dasar machine learning, analisis data, evaluasi model, AI agentik, integrasi model bahasa besar, Retrieval-Augmented Generation (RAG), dan perancangan sistem AIoT.",
+    "category": "Keahlian Teknis"
+  }
+}

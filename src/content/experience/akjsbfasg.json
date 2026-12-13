@@ -1,0 +1,82 @@
+{
+  "organization": "CV Omah IoT",
+  "role": "Hardware Development Intern",
+  "category": "Internship - Gained hands-on industry experience in developing, assembling, integrating, and testing IoT devices, with a primary focus on hardware development and system reliability.",
+  "startDate": "2026-02",
+  "endDate": "2026-07",
+  "ongoing": false,
+  "responsibilities": [
+    "Assembled and integrated microcontrollers, sensors, actuators, and supporting electronic components for IoT-based devices.",
+    "Performed wiring, soldering, hardware prototyping, and device assembly.",
+    "Conducted functional testing and sensor reading verification.",
+    "Identified and resolved hardware-related issues to support system reliability."
+  ],
+  "contributions": [
+    "Made a major contribution to the development of an AI-based automatic waste sorting system.",
+    "Contributed to the development of an automated irrigation system based on environmental sensors.",
+    "Supported hardware integration, device testing, and troubleshooting throughout the development process."
+  ],
+  "images": [
+    {
+      "image": "/uploads/whatsapp-image-2026-12-13-at-17.06.28-1-.jpeg",
+      "alt": "Dokumentasi"
+    },
+    {
+      "image": "/uploads/whatsapp-image-2026-12-13-at-16.53.03.jpeg",
+      "alt": "Dokumentasi"
+    },
+    {
+      "image": "/uploads/whatsapp-image-2026-12-13-at-17.06.29.jpeg",
+      "alt": "Dokumentasi"
+    },
+    {
+      "image": "/uploads/whatsapp-image-2026-12-13-at-17.06.12.jpeg",
+      "alt": "Dokumentasi"
+    },
+    {
+      "image": "/uploads/whatsapp-image-2026-12-13-at-17.06.22.jpeg",
+      "alt": "Dokumentasi"
+    },
+    {
+      "image": "/uploads/whatsapp-image-2026-12-13-at-17.06.26.jpeg",
+      "alt": "Dokumentasi"
+    },
+    {
+      "image": "/uploads/whatsapp-image-2026-12-13-at-17.06.27.jpeg",
+      "alt": "Dokumentasi"
+    },
+    {
+      "image": "/uploads/whatsapp-image-2026-12-13-at-17.06.13.jpeg",
+      "alt": "Dokumentasi"
+    },
+    {
+      "image": "/uploads/whatsapp-image-2026-12-13-at-17.06.24.jpeg",
+      "alt": "Dokumentasi"
+    },
+    {
+      "image": "/uploads/whatsapp-image-2026-12-13-at-17.06.27-1-.jpeg",
+      "alt": "Dokumentasi"
+    },
+    {
+      "image": "/uploads/whatsapp-image-2026-12-13-at-17.06.28.jpeg",
+      "alt": "Dokumentasi"
+    }
+  ],
+  "order": 1,
+  "visible": true,
+  "indonesian": {
+    "role": "Peserta Magang Pengembangan Perangkat Keras",
+    "category": "Magang. Memperoleh pengalaman langsung di industri dalam mengembangkan, merakit, mengintegrasikan, dan menguji perangkat IoT, dengan fokus utama pada pengembangan perangkat keras dan keandalan sistem.",
+    "responsibilities": [
+      "Merakit dan mengintegrasikan mikrokontroler, sensor, aktuator, dan komponen elektronika pendukung untuk perangkat berbasis IoT.",
+      "Melakukan pengawatan, penyolderan, pembuatan prototipe perangkat keras, dan perakitan perangkat.",
+      "Melakukan pengujian fungsional dan memverifikasi pembacaan sensor.",
+      "Mengidentifikasi dan mengatasi masalah perangkat keras untuk mendukung keandalan sistem."
+    ],
+    "contributions": [
+      "Memberikan kontribusi besar pada pengembangan sistem pemilah sampah otomatis berbasis AI.",
+      "Berkontribusi pada pengembangan sistem irigasi otomatis berbasis sensor lingkungan.",
+      "Mendukung integrasi perangkat keras, pengujian perangkat, dan pemecahan masalah sepanjang proses pengembangan."
+    ]
+  }
+}

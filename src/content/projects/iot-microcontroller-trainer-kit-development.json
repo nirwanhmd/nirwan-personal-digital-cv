@@ -1,0 +1,36 @@
+{
+  "title": "IoT & Microcontroller Trainer Kit Development",
+  "summary": "An educational IoT and microcontroller trainer kit integrating analog and digital sensors, ADC, I2C communication, and relay-based actuator control to support hands-on embedded systems programming and IoT experimentation.",
+  "description": "This project focuses on the development of an IoT and microcontroller trainer kit as an integrated educational platform for practical learning and experimentation in embedded systems.\n\nThe trainer kit incorporates various sensors with analog and digital interfaces, analog-to-digital conversion (ADC), and I2C communication. It also integrates relay modules to support output control and actuator-based experiments.\n\nThe platform enables users to explore microcontroller programming, sensor data acquisition, peripheral communication, actuator control, and IoT system integration within a single hardware platform.\n\nThe development process emphasizes hardware integration, electronic circuit design, component arrangement, wiring, microcontroller programming, and functional testing to create a practical and versatile engineering learning medium.\n\nThis project demonstrates the application of embedded systems, electronics, communication protocols, and IoT technologies in developing educational hardware solutions.",
+  "background": "Learning microcontroller programming and IoT development requires practical experience in integrating sensors, communication interfaces, and actuators. This project provides an integrated educational platform that simplifies hardware experimentation and bridges theoretical knowledge with practical engineering applications.",
+  "contribution": "Contributed to the design and development of the IoT and microcontroller trainer kit, including electronic circuit design, component selection and arrangement, sensor integration, hardware assembly, wiring, microcontroller programming, communication interface implementation, relay control, functional testing, and troubleshooting.",
+  "categories": [
+    "IoT & Embedded Systems"
+  ],
+  "cover": "/uploads/whatsapp-image-2026-12-13-at-17.06.13-1-.jpeg",
+  "gallery": [
+    {
+      "image": "/uploads/whatsapp-image-2026-12-13-at-17.06.13-1-.jpeg",
+      "alt": "Dokumentasi"
+    },
+    {
+      "alt": "Dokumentasi",
+      "image": "/uploads/whatsapp-image-2026-12-13-at-17.06.14.jpeg"
+    },
+    {
+      "alt": "Dokumentasi",
+      "image": "/uploads/whatsapp-image-2026-12-13-at-17.06.24.jpeg"
+    }
+  ],
+  "status": "Internship Project",
+  "featured": true,
+  "order": 1,
+  "visible": true,
+  "indonesian": {
+    "title": "Pengembangan Trainer Kit IoT dan Mikrokontroler",
+    "summary": "Trainer kit pembelajaran IoT dan mikrokontroler yang mengintegrasikan sensor analog dan digital, ADC, komunikasi I2C, serta pengendalian aktuator berbasis relay untuk mendukung praktikum pemrograman sistem tertanam dan eksperimen IoT.",
+    "description": "Proyek ini berfokus pada pengembangan trainer kit IoT dan mikrokontroler sebagai platform pembelajaran terintegrasi untuk mendukung kegiatan praktikum dan eksperimen sistem tertanam.\n\nTrainer kit mengintegrasikan berbagai sensor dengan antarmuka analog dan digital, konversi analog ke digital (ADC), serta komunikasi I2C. Sistem juga dilengkapi modul relay untuk mendukung eksperimen pengendalian keluaran dan aktuator.\n\nPlatform ini memungkinkan pengguna mempelajari pemrograman mikrokontroler, akuisisi data sensor, komunikasi antarperangkat, pengendalian aktuator, serta integrasi sistem IoT dalam satu perangkat.\n\nProses pengembangan berfokus pada integrasi perangkat keras, perancangan rangkaian elektronika, penataan komponen, pengkabelan, pemrograman mikrokontroler, serta pengujian fungsional untuk menghasilkan media pembelajaran teknik yang praktis dan fleksibel.\n\nProyek ini menunjukkan penerapan sistem tertanam, elektronika, protokol komunikasi, dan teknologi IoT dalam pengembangan perangkat keras sebagai media pembelajaran.",
+    "contribution": "Berkontribusi dalam perancangan dan pengembangan trainer kit IoT dan mikrokontroler, meliputi perancangan rangkaian elektronika, pemilihan dan penataan komponen, integrasi sensor, perakitan perangkat keras, pengkabelan, pemrograman mikrokontroler, implementasi antarmuka komunikasi, pengendalian relay, pengujian fungsional, serta troubleshooting.",
+    "background": "Learning microcontroller programming and IoT development requires practical experience in integrating sensors, communication interfaces, and actuators. This project provides an integrated educational platform that simplifies hardware experimentation and bridges theoretical knowledge with practical engineering applications."
+  }
+}

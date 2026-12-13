@@ -1,0 +1,82 @@
+/* Base palettes and shared typography for the engineering portfolio. */
+:root {
+  --bg: #0b1120;
+  --surface: #151e2e;
+  --panel: #0c2030;
+  --nav: #081522;
+  --primary: #3b82f6;
+  --accent: #22d3ee;
+  --highlight: #89e7f3;
+  --text: #f1f5f9;
+  --muted: #a5b3c8;
+  --border: #294355;
+  --coral: #ff5c5c;
+  --coral-ink: #ff8b86;
+  --signal-surface: #102b40;
+  --signal-text: #b3c6e8;
+  --contact-blue: #173b96;
+  --contact-ink: #f8fbff;
+  --contact-muted: #d6e4ff;
+  --contact-rule: #8daef2;
+  --action: #2dd9f3;
+  --action-hover: #75e9f7;
+  --on-action: #032135;
+  --canvas-lines: rgb(132 157 206 / 0.12);
+  --shadow: 0 24px 55px rgb(0 0 0 / 0.22);
+  --deep: #041421;
+  --sea: #0c3045;
+  --mesa: #19536b;
+  --air: #4193aa;
+  --horizon: #d18a8a;
+  --ridge: #498398;
+  --ridge-line: #90d7e0;
+  --wire: #77e1eb;
+  --board: #103c4b;
+  --spark: #ffa19a;
+  --dish-surface: #154357;
+  --plate: linear-gradient(125deg, #102738, #0b1a29 80%);
+  --beam: #38d9ee;
+  --max-width: 1280px;
+  --heading: 'Space Grotesk Variable', system-ui, sans-serif;
+  --body: 'Inter Variable', system-ui, sans-serif;
+  --mono: ui-monospace, 'Cascadia Mono', monospace;
+  --square-grid:
+    linear-gradient(90deg, var(--canvas-lines) 1px, transparent 1px),
+    linear-gradient(var(--canvas-lines) 1px, transparent 1px);
+  color-scheme: dark;
+}
+
+:root[data-theme='light'] {
+  --bg: #f2f6f8;
+  --deep: #e9f2f4;
+  --sea: #c2e0e6;
+  --mesa: #77a8b8;
+  --air: #91bac6;
+  --horizon: #edbc9d;
+  --ridge: #648da2;
+  --ridge-line: #446475;
+  --wire: #075d72;
+  --board: #b2d1d7;
+  --spark: #a53e46;
+  --dish-surface: #9fc5d1;
+  --plate: linear-gradient(120deg, #fff, #edf4f7);
+  --beam: #006b82;
+  --action: #08667c;
+  --action-hover: #034e60;
+  --on-action: #fff;
+  --surface: #fff;
+  --panel: #eaf0f7;
+  --nav: #fff;
+  --primary: #2563eb;
+  --accent: #0e7490;
+  --highlight: #075a73;
+  --text: #0f172a;
+  --muted: #475569;
+  --border: #bccadd;
+  --coral-ink: #a52f35;
+  --signal-surface: #e0ebfc;
+  --signal-text: #294568;
+  --canvas-lines: rgb(52 86 137 / 0.14);
+  --shadow: 0 16px 40px rgb(32 55 91 / 0.12);
+  color-scheme: light;
+}

@@ -1,0 +1,14 @@
+{
+  "title": "CCNA: Switching, Routing, and Wireless Essentials",
+  "issuer": "Cisco Networking Academy",
+  "issueDate": "2025",
+  "image": "/uploads/ccna-_switching-_routing-_and_wireless_essentials_certificate.png",
+  "category": "Networking",
+  "description": "Completed coursework covering switching and routing fundamentals, VLAN configuration, inter-VLAN routing, wireless networks, network redundancy, and basic network troubleshooting.",
+  "order": 2,
+  "visible": true,
+  "indonesian": {
+    "category": "Jaringan",
+    "description": "Menyelesaikan pembelajaran yang mencakup dasar-dasar switching dan routing, konfigurasi VLAN, routing antar-VLAN, jaringan nirkabel, redundansi jaringan, serta pemecahan masalah jaringan dasar."
+  }
+}

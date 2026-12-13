@@ -1,0 +1,15 @@
+{
+  "title": "Internship Completion – Hardware Development",
+  "issuer": "CV Omah IoT",
+  "issueDate": "2026",
+  "image": "/uploads/whatsapp-image-2026-12-13-at-20.01.37.jpeg",
+  "category": "Professional Experience",
+  "description": "Successfully completed a six-month internship at CV Omah IoT as a Hardware Development Intern, gaining practical industry experience in IoT device development, electronic circuit assembly, sensor and microcontroller integration, hardware testing, and system troubleshooting. Contributed to the development of intelligent automation and IoT-based solutions.",
+  "order": 1,
+  "visible": true,
+  "indonesian": {
+    "imageAlt": "Sertifikat Penyelesaian Magang – Pengembangan Perangkat Keras",
+    "category": "Pengalaman Profesional",
+    "description": "Menyelesaikan program magang selama enam bulan di CV Omah IoT sebagai Hardware Development Intern dengan memperoleh pengalaman praktis di industri dalam pengembangan perangkat IoT, perakitan rangkaian elektronika, integrasi sensor dan mikrokontroler, pengujian perangkat keras, serta troubleshooting sistem. Turut berkontribusi dalam pengembangan solusi otomasi cerdas dan sistem berbasis IoT."
+  }
+}
